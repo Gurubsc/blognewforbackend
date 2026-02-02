@@ -1,29 +1,32 @@
-const express = require('express')
-const  mongoose = require('mongoose')
-const bodypaser = require('body-parser')
-const postRoter = require('./routes/posts')
+const express = require('express');
+const mongoose = require('mongoose');
 const cors = require('cors');
+const postRouter = require('./routes/posts');
 
-//new express app
-const app = express()
-const PORT = process.env.PORT || 3000
 
-//middleware
-app.use(bodypaser.json())
+require('dotenv').config();
 
+//new app
+const app = express();
+const PORT = process.env.PORT || 10000;
+
+// middleware
+app.use(express.json());
 app.use(cors());
 
+// routes
+app.use('/api/posts', postRouter);
 
-//connect mongodb
-mongoose.connect('mongodb+srv://gunu1082_db_user:C3iwfbdnIgE4mVk7@cluster0.ak4tvk3.mongodb.net/bloger?retryWrites=true&w=majority' )
-.then(() => console.log("mongodb connect"))
-.catch((err) => console.log("db error", err))
+app.get('/', (req, res) => {
+  res.send('Hello world');
+});
 
-app.use('/api/posts' , postRoter) 
+// DB connect
+mongoose.connect(process.env.MONGODB_URI)
+  .then(() => console.log('MongoDB connected'))
+  .catch(err => console.log('DB error:', err.message));
 
-app.get('/' , (req,res) => {
-    res.send("Hello world")
-})
-
-
-app.listen(PORT , console.log(`server is run ${PORT}`))
+// server
+app.listen(PORT, () => {
+  console.log(`Server running on port ${PORT}`);
+});
