@@ -1,0 +1,48 @@
+[
+  {
+    "title": "Getting Started with Modern Web Development",
+    "content": "Web development has evolved rapidly with modern frameworks and tools. This article explores HTML, CSS, JavaScript, and popular libraries like React and Next.js, along with best practices for building scalable and responsive web applications.",
+    "category": "Web Development",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "createdAt": "2025-01-10T10:00:00.000Z",
+    "updatedAt": "2025-01-10T10:00:00.000Z"
+  },
+  {
+    "title": "Best Practices in Software Development",
+    "content": "Software development is more than writing code. This post covers clean code principles, version control, testing strategies, and agile methodologies that help teams deliver reliable and maintainable software.",
+    "category": "Software Development",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "createdAt": "2025-01-12T12:30:00.000Z",
+    "updatedAt": "2025-01-12T12:30:00.000Z"
+  },
+  {
+    "title": "Building Scalable Mobile Applications",
+    "content": "Mobile development focuses on creating fast, secure, and user-friendly applications. Learn about cross-platform development, performance optimization, and modern mobile app architectures.",
+    "category": "Mobile Development",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "createdAt": "2025-01-15T09:15:00.000Z",
+    "updatedAt": "2025-01-15T09:15:00.000Z"
+  },
+ {
+  "title": "DevOps Essentials for Faster Delivery",
+  "content": "DevOps bridges the gap between development and operations. This article explains CI/CD pipelines, automation, containerization, and monitoring to ensure faster and more reliable software delivery.",
+  "category": "DevOps",
+  "author": "Admin",
+  "image": "https://i.ibb.co/mVThrWjc/25225452-7041508.jpg",
+  "createdAt": "2025-01-18T14:45:00.000Z",
+  "updatedAt": "2025-01-18T14:45:00.000Z"
+},
+ {
+  "title": "UI/UX Design Principles for Better User Experience",
+  "content": "UI/UX design focuses on usability and user satisfaction. Discover key design principles, accessibility tips, and tools that help create intuitive and visually appealing digital products.",
+  "category": "UI/UX Design",
+  "author": "Admin",
+  "image": "https://i.ibb.co/BVH6Q9JH/16683353-5757453.jpg",
+  "createdAt": "2025-01-20T11:20:00.000Z",
+  "updatedAt": "2025-01-20T11:20:00.000Z"
+}
+
+]
